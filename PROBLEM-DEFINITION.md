@@ -5,3 +5,9 @@ MATERIAL HANDLING BOT
                      Table 1: Questions and answers
 |SL.NO|QUESTION|ANSWER|OBJECTIVE/FUNCTION/CONSTRAINTS|
 |-----|--------|------|------------------------------|
+|1|WHATIS THE USE|
+|2|WHAT IS THE SIZE|
+|3|HOW MUCH WEIGHT IT CAN HANDLE|
+|4|WHAT SHOULD BE THE BATTERY LIFE|
+|5|WHAT SHOULD BE SPEED OF THE MODEL|
+|6|
