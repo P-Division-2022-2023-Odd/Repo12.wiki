@@ -57,4 +57,7 @@ Design a fully automatic, sensored material handling machine for transporting ma
 ***
 
 ### 1.5 ESTABLISH FUNCTIONS 
-#### STEP 1:
+#### STEP 1: PREPARE A LIST OF DESIGN FUNCTIONS
+          Table 5: Identified Functions
+|SL NO|FUNCTIONS|
+
