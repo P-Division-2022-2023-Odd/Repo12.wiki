@@ -60,4 +60,13 @@ Design a fully automatic, sensored material handling machine for transporting ma
 #### STEP 1: PREPARE A LIST OF DESIGN FUNCTIONS
           Table 5: Identified Functions
 |SL NO|FUNCTIONS|
+|-----|---------|
+|1|DETECT THE OBJECT|
+|2|LIFT THE OBJECT|
+|3|HANDLE IT CAREFULLY|
+|4|MOVEMENT ON ROUGH AND SLIPPERY PATHS|
+|5|INDICATE ON LIFTING THE OBJECT|
+|6|INDICATE OBSTACLES|
+|7|INDICATE ON TASK COMPLETION|
+|8||
 
