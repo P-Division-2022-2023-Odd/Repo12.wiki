@@ -49,3 +49,8 @@ Design a fully automatic, sensored material handling machine for transporting ma
 |2|WEIGHT IT CAN HANDLE SHOULD BE 30-40 KGS|
 |3|BATTERY LIFE SHOULD BE 5-6 HOURS|
 |4|SPEED SHOULD BE 1.5 m/s|
+|5|WEIGHT OF MACHINE SHOULD BE 2-3 KG|
+|6|COST OF MACHINE SHOULD RANGE 4000-5000|
+
+#### PROBLEM DEFINITION VERSION 1.2:-
+Design a fully automatic, sensored material handling machine for transporting materials accurately and it should be user friendly.Machine should not exceed 1.5 feet, it should be able to handle weight of 30-40 kgs, it should have battery life of 5-6 hours, it should have speed of upto 1.5 m/s
